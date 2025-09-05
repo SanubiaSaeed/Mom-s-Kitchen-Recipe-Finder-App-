@@ -1,0 +1,31 @@
+.recipeSection{
+   
+   margin-top: 50px;
+}
+
+.Instructions{
+   text-align:center;
+   margin-top: 50px;
+}
+
+.recipeSection h1{
+   color: rgb(241, 54, 54);
+   margin-bottom: 10px;
+}
+.recipeSection h5{
+   color: rgb(245, 166, 19) ;
+}
+
+.YoutubeVideo{
+   justify-content: center;
+   align-items: center;
+   text-align: center;
+   margin-top: 50px;
+   margin-bottom: 50px;
+}
+.YoutubeVideo iframe {
+   height: 500px;
+   width: 90% ;
+  
+ 
+}
